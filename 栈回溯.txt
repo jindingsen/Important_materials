@@ -1,0 +1,6 @@
+栈回溯
+gcc libgcc
+unwind.h
+cmbacktrace(库)
+每个栈有一个地址，把地址打印出来
+-funwind-tables
